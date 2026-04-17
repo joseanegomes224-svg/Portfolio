@@ -1,11 +1,18 @@
-# Portfólio — Joseane de Carvalho Gomes
+# Portfólio — Joseane de Carvalho Gomes (React)
 
-Portfólio pessoal profissional.
+Versão React + Vite do portfólio. A branch `main` mantém a versão HTML/CSS/JS (GitHub Pages).
 
-## Branches
-- `main` — versão HTML/CSS/JS (GitHub Pages)
-- `feat/react-portfolio` — versão React + Vite (Vercel)
+## Stack
+- React 18
+- Vite 5
 
-## Contato
-- E-mail: Joseanegomes224@gmail.com
-- GitHub: [@joseanegomes224-svg](https://github.com/joseanegomes224-svg)
+## Scripts
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build
+```
+
+## Deploy
+- **GitHub Pages** → branch `main`
+- **Vercel** → branch `feat/react-portfolio`
